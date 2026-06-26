@@ -1,7 +1,3 @@
-<br />
-
-## ST-LINK pinouts
-
 <img width="667" height="443" alt="g3" src="https://github.com/user-attachments/assets/e40bea51-4374-4d9d-bd09-cbbc52b15e85" />
 
 ST-LINK pinout for G3/F3  
