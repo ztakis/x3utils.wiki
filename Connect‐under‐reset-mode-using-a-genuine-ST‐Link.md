@@ -1,5 +1,3 @@
-# Connect-under-reset mode using a genuine ST-Link
-
 For this I used the st-link part from a cheap Nucleo board (~20 Euros).  
 I had no success with st-link clones. Genuine worked.  
 The left part is the st-link part and you need to remove those two jumpers,
