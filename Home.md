@@ -26,15 +26,15 @@ Supported model family:
 
 ## Pages
 
-- [1. ST-LINK pinouts](1.-ST-LINK-pinouts)
-- [2. Windows quick start](2.-Windows-quick-start)
-- [3. Linux quick start](3.-Linux-quick-start)
-- [4. macOS quick start](4.-macOS-quick-start)
-- [5. Connection modes](5.-Connection-modes)
-- [6. Special mode / blinker buttons](6.-Special-mode-blinker-buttons)
-- [7. Clone ST-Link C45 guide](7.-Clone-ST-Link-C45-guide)
-- [8. Genuine ST-Link guide](8.-Genuine-ST-Link-guide)
-- [9. Backups and flashing safely](9.-Backups-and-flashing-safely)
+- [01. ST-LINK pinouts](01.-ST-LINK-pinouts)
+- [02. Windows quick start](02.-Windows-quick-start)
+- [03. Linux quick start](03.-Linux-quick-start)
+- [04. macOS quick start](04.-macOS-quick-start)
+- [05. Connection modes](05.-Connection-modes)
+- [06. Special mode / blinker buttons](06.-Special-mode-blinker-buttons)
+- [07. Clone ST-Link C45 guide](07.-Clone-ST-Link-C45-guide)
+- [08. Genuine ST-Link guide](08.-Genuine-ST-Link-guide)
+- [09. Backups and flashing safely](09.-Backups-and-flashing-safely)
 - [10. Troubleshooting](10.-Troubleshooting)
 
 ## Safety
